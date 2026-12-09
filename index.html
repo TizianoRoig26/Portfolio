@@ -1,174 +1,23 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tiziano Roig</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header>
-    <section class="container">
-    <h1 href="index.html" class="nombre">Tiziano Roig</h1>
-    
-    <nav class="navbar">    
-        <ul class="nav-links">
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#proyectos">Proyectos</a></li>
-            <li><a href="#lenguajes">Lenguajes</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-            <li><button class="btn-cv" onclick="window.open('./docs/cv.pdf', '_blank', 'noopener')">CV</button></li>
-        </ul>
-    </nav>
-    <div class="btn-menu" id="btn-menu"><img src="./img/menu.svg" alt="menú Desplegable"></div>
-</section>
-</header>
-    <main>
-        <section class="sobreMi" id="inicio">
-            <div class="descripcion">
-                <h1 class="titulo" >Tiziano Roig</h1>
-                <br>
-                <div class="parrafo">
-                    <p>Hola, soy Tiziano Roig, programador y creador de soluciones tecnológicas. Combino desarrollo web y automatización para transformar ideas en proyectos reales.</p>
-                    <br>
-                    <p>Actualmente curso la Tecnicatura en Programación y tengo experiencia en desarrollo de sistemas, bases de datos y automatización de procesos. Me apasiona aprender nuevas tecnologías y llevar proyectos desde la idea hasta la implementación.</p>
-                    <button class="btn-cv" onclick="window.open('cv.pdf', '_blank', 'noopener')">CV</button>
-                </div>
-            </div>
-            <div class="foto&Link">
-                <img class="img" src="./img/avatar.png" alt="Foto de perfil">
-                <section class="iconos">
-                <a href="https://www.linkedin.com/in/tu-perfil" target="_blank" class="btn-redes">
-                    <img src="./img/brand-linkedin.svg" alt="Linkedin">
-                </a>
-                <a href="https://github.com/tu-user" target="_blank" class="btn-redes">
-                    <img src="./img/brand-github.svg" alt="GitHub">
-                </a>
-        </section>
-            </div>
-        </section>
-        <hr>
-        <h2 class="tituloProyectos">Proyectos</h2>
-        <div class="proyectos animar"  id="proyectos">
-            <article class="tarjeta1">
-                <img class="imgP" src="./img/Captura de pantalla 2025-11-15 154107.png" alt="Proyecto-FoodStore">
-                <div class="nombreProyecto">
-                        <h2>FoodStore</h2>
-                    <div class="lenguajeIconos">
-                        <div class="iconosArriba">
-                            <img src="./img/brand-javascript.svg" alt="ts">
-                            <img src="./img/Postgresql--Streamline-Simple-Icons.svg" alt="postgres">
-                        </div>
-                        <div class="iconosAbajo">
-                            <img src="./img/Java--Streamline-Font-Awesome.svg" alt="java">
-                            <img src="./img/file-type-html.svg" alt="html">
-                        </div>
-                    </div>
-                </div>
-                <p>Food Store es un sistema full-stack para gestión de pedidos de comida. Front en TypeScript + Vite y backend en Spring Boot. Implementé catálogo, carrito persistente, órdenes, panel admin y flujos completos de compra.</p>
-            </article>
-            <article class="tarjeta2 animar" >
-                <img src="./img/Captura de pantalla 2025-11-15 155039.png" alt="Proyecto-ORT">
-                <div class="nombreProyecto">
-                        <h2>OR Transporte</h2>
-                    <div class="lenguajeIconos">
-                        <div class="iconosArriba">
-                            <img src="./img/brand-wordpress.svg" alt="brand-wordpress">
-                            <img src="./img/sql.svg" alt="sql">
-                        </div>
-                        <div class="iconosAbajo">
-                            <img src="./img/brand-github.svg" alt="GitHub">
-                        </div>
-                    </div>
-                </div>
-                <p>Desarrollé la web de Oscar Roig Transporte con un enfoque moderno y funcional, integrando diseño responsive, optimización de carga y una estructura clara para mostrar servicios y flota.</p>
-            </article>
-            <article class="tarjeta3 animar" >
-                <img src="./img/sv.png" alt="Proyecto-Savage-Wine">
-                <div class="nombreProyecto">
-                        <h2>Savage Wine</h2>
-                    <div class="lenguajeIconos">
-                        <div class="iconosArriba">
-                            <img src="./img/brand-wordpress.svg" alt="brand-wordpress">
-                            <img src="./img/sql.svg" alt="sql">
-                        </div>
-                        <div class="iconosAbajo">
-                            <img src="./img/brand-github.svg" alt="GitHub">
-                        </div>
-                    </div>
-                </div>
-                <p>Construí la web de Savage Wine enfocada en turismo premium, con diseño visual atractivo, navegación intuitiva y componentes dinámicos que destacan experiencias, rutas y servicios exclusivos.</p>
-            </article>
-        </div>
-        <hr>
-        <section class="contenedorLenguajes animar"  id="lenguajes">
-            <h2 class="tituloLenguaje">Tecnologías</h2>
-            <div class="lenguajes" >
-                <div class="fila" >
-                    <article class="tarjeta" id="css">
-                        <img src="./img/file-type-css.svg" alt="CSS">
-                        <h3>CSS</h3>
-                    </article>
-
-                    <article class="tarjeta" id="sql">
-                        <img src="./img/sql.svg" alt="SQL">
-                        <h3>SQL</h3>
-                    </article>
-
-                    <article class="tarjeta" id="js">
-                        <img src="./img/brand-javascript.svg" alt="JavaScript">
-                        <h3>JAVA SCRIPT</h3>
-                    </article>
-                </div>
-
-                <div class="fila">
-                    <article class="tarjeta" id="html">
-                        <img src="./img/file-type-html.svg" alt="HTML5">
-                        <h3>HTML5</h3>
-                    </article>
-
-                    <article class="tarjeta" id="python">
-                        <img src="./img/brand-python.svg" alt="Python">
-                        <h3>PYTHON</h3>
-                    </article>
-
-                    <article class="tarjeta" id="java">
-                        <img src="./img/Java--Streamline-Font-Awesome.svg" alt="Java">
-                        <h3>JAVA</h3>
-                    </article>
-                </div>
-            </div>
-        </section>
-          <hr>
-          <div class="contacto animar" id="contacto">
-            <form action="" class="formulario">
-            <h2>Contacto</h2>
-            <article class="input">
-                <label for="nombre">Nombre</label>
-                <input type="text" id="nombre" placeholder="Ej. Juan">
-            </article>
-            <article class="input">
-                <label for="email">Email</label>
-                <input type="email" id="email" placeholder="Ej. juan@example.com">
-            </article>
-            <article class="input"> 
-                <label for="mensaje">Mensaje</label>
-                <textarea id="mensaje" placeholder="Ej. Hola"></textarea>
-            </article>
-            <button type="submit" class="btnEnviar">Enviar</button>
-        </form>
-        </div>
-
-        <div class="wsp" >
-            <a href="https://wa.me/5492612466616" target="_blank">
-                <img src="./img/brand-whatsapp (1).svg" width="50px" alt="WhatsApp">
-            </a>
-        </div>
-
-    </main>
-    <footer class="footer">
-        <p>Tiziano Roig 2025 | Todos los derechos reservados</p>
-    </footer>
-</body>
-    <script src="script.js"></script>
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio de Tiziano Roig — Desarrollador web y creador de soluciones tecnológicas. Proyectos en producción, sistemas full-stack y automatización."
+    />
+    <title>Tiziano Roig | Desarrollador Web &amp; Full-Stack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/Portfolio/assets/index-DSERtN9b.js"></script>
+    <link rel="stylesheet" crossorigin href="/Portfolio/assets/index-DSrZirDP.css">
+  </head>
+  <body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-zinc-200 selection:text-zinc-950">
+    <div id="root"></div>
+  </body>
 </html>
