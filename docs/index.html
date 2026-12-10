@@ -187,10 +187,11 @@
                 <button
                   type="button"
                   class="showcase-btn showcase-btn-subtle"
+                  data-project="estilotravel"
                   data-title="Estilotravel.com"
                   data-gallery='["./images/estilotravel.jpg"]'
                 >
-                  Ver capturas
+                  Ver detalle
                   <span aria-hidden="true">&rsaquo;</span>
                 </button>
               </div>
@@ -224,10 +225,11 @@
                 <button
                   type="button"
                   class="showcase-btn showcase-btn-subtle"
+                  data-project="savagewine"
                   data-title="Savagewine.com.ar"
                   data-gallery='["./images/savagewine.png"]'
                 >
-                  Ver capturas
+                  Ver detalle
                   <span aria-hidden="true">&rsaquo;</span>
                 </button>
               </div>
@@ -261,10 +263,11 @@
                 <button
                   type="button"
                   class="showcase-btn showcase-btn-subtle"
+                  data-project="oscarroig"
                   data-title="Oscarroigtransporte.com"
                   data-gallery='["./images/oscarroigtransporte.png"]'
                 >
-                  Ver capturas
+                  Ver detalle
                   <span aria-hidden="true">&rsaquo;</span>
                 </button>
               </div>
@@ -293,10 +296,11 @@
                 <button
                   type="button"
                   class="showcase-btn showcase-btn-subtle"
+                  data-project="foodstore"
                   data-title="FoodStore"
                   data-gallery='["./images/foodstore.png"]'
                 >
-                  Ver capturas
+                  Ver detalle
                   <span aria-hidden="true">&rsaquo;</span>
                 </button>
               </div>
@@ -330,10 +334,11 @@
                 <button
                   type="button"
                   class="showcase-btn showcase-btn-subtle"
+                  data-project="tastserv"
                   data-title="TASTSERV"
                   data-gallery='["./images/tastserv.jpg"]'
                 >
-                  Ver capturas
+                  Ver detalle
                   <span aria-hidden="true">&rsaquo;</span>
                 </button>
               </div>
@@ -358,10 +363,11 @@
                 <button
                   type="button"
                   class="showcase-btn"
+                  data-project="turyvis"
                   data-title="TuryVis"
                   data-gallery='["./images/turyvis-reservas.png","./images/turyvis-dashboard.png","./images/turyvis-tabla.jpg","./images/turyvis-config.png"]'
                 >
-                  Ver capturas
+                  Ver detalle
                   <span aria-hidden="true">&rsaquo;</span>
                 </button>
               </div>
@@ -526,13 +532,14 @@
       <div class="modal-dialog">
         <div class="modal-header">
           <div>
-            <span class="section-eyebrow">Vista previa</span>
-            <h3 class="modal-title" id="modal-title">Capturas</h3>
+            <span class="modal-category" id="modal-category">Proyecto</span>
+            <h3 class="modal-title" id="modal-title">Detalle</h3>
           </div>
-          <button type="button" id="modal-close" class="modal-close" aria-label="Cerrar galería">
+          <button type="button" id="modal-close" class="modal-close" aria-label="Cerrar detalle">
             &times;
           </button>
         </div>
+
         <div class="modal-stage">
           <img id="modal-img" src="./images/turyvis-reservas.png" alt="Captura del proyecto" />
           <button type="button" id="modal-prev" class="modal-arrow modal-prev" aria-label="Anterior">
@@ -543,6 +550,29 @@
           </button>
         </div>
         <div class="modal-dots" id="modal-dots"></div>
+
+        <div class="modal-info">
+          <p class="modal-desc" id="modal-desc"></p>
+
+          <div class="modal-highlights-wrap">
+            <h4 class="modal-subheading">Lo implementado</h4>
+            <ul class="modal-highlights" id="modal-highlights"></ul>
+          </div>
+
+          <div class="modal-footer">
+            <ul class="modal-stack" id="modal-stack" aria-label="Tecnologías"></ul>
+            <a
+              id="modal-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              hidden
+            >
+              Visitar sitio
+            </a>
+          </div>
+        </div>
       </div>
     </div>
 
