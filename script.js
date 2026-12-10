@@ -18,39 +18,60 @@ if (menuToggle && mobileMenu) {
   });
 }
 
-document.querySelectorAll('[data-gallery]').forEach((container) => {
-  const raw = container.getAttribute('data-gallery');
-  if (!raw) return;
+const openGalleryBtn = document.getElementById('open-turyvis-gallery');
+const modal = document.getElementById('gallery-modal');
+const modalBackdrop = document.getElementById('modal-backdrop');
+const modalClose = document.getElementById('modal-close');
+const modalImg = document.getElementById('modal-img');
+const modalPrev = document.getElementById('modal-prev');
+const modalNext = document.getElementById('modal-next');
+const modalDots = document.getElementById('modal-dots');
 
-  const images = JSON.parse(raw);
-  const img = container.querySelector('.gallery-img');
-  const prevBtn = container.querySelector('.gallery-prev');
-  const nextBtn = container.querySelector('.gallery-next');
-  const dots = Array.from(container.querySelectorAll('.gallery-dot'));
-
-  if (!img || images.length === 0) return;
-
+if (openGalleryBtn && modal && modalImg && modalDots) {
+  const images = JSON.parse(openGalleryBtn.getAttribute('data-gallery') || '[]');
   let activeIndex = 0;
 
-  const render = (index) => {
+  const renderSlide = (index) => {
     activeIndex = (index + images.length) % images.length;
-    img.src = images[activeIndex];
-    img.alt = `Captura de TuryVis (${activeIndex + 1} de ${images.length})`;
+    modalImg.src = images[activeIndex];
+    modalImg.alt = `Captura de TuryVis (${activeIndex + 1} de ${images.length})`;
 
-    dots.forEach((dot, dotIndex) => {
-      dot.classList.toggle('is-active', dotIndex === activeIndex);
+    modalDots.querySelectorAll('.modal-dot').forEach((dot, i) => {
+      dot.classList.toggle('is-active', i === activeIndex);
     });
   };
 
-  prevBtn?.addEventListener('click', () => render(activeIndex - 1));
-  nextBtn?.addEventListener('click', () => render(activeIndex + 1));
-  dots.forEach((dot) => {
-    dot.addEventListener('click', () => {
-      const idx = Number(dot.getAttribute('data-index'));
-      if (!Number.isNaN(idx)) render(idx);
-    });
+  images.forEach((_, index) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.className = 'modal-dot';
+    dot.setAttribute('aria-label', `Ver captura ${index + 1}`);
+    dot.addEventListener('click', () => renderSlide(index));
+    modalDots.appendChild(dot);
   });
-});
+
+  const openModal = () => {
+    renderSlide(0);
+    modal.hidden = false;
+  };
+
+  const closeModal = () => {
+    modal.hidden = true;
+  };
+
+  openGalleryBtn.addEventListener('click', openModal);
+  modalClose?.addEventListener('click', closeModal);
+  modalBackdrop?.addEventListener('click', closeModal);
+  modalPrev?.addEventListener('click', () => renderSlide(activeIndex - 1));
+  modalNext?.addEventListener('click', () => renderSlide(activeIndex + 1));
+
+  document.addEventListener('keydown', (event) => {
+    if (modal.hidden) return;
+    if (event.key === 'Escape') closeModal();
+    if (event.key === 'ArrowLeft') renderSlide(activeIndex - 1);
+    if (event.key === 'ArrowRight') renderSlide(activeIndex + 1);
+  });
+}
 
 const yearEl = document.getElementById('current-year');
 if (yearEl) {
