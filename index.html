@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" class="scroll-smooth">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,10 +14,664 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/Portfolio/assets/index-DSERtN9b.js"></script>
-    <link rel="stylesheet" crossorigin href="/Portfolio/assets/index-DSrZirDP.css">
+    <link rel="stylesheet" href="./style.css" />
   </head>
-  <body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-zinc-200 selection:text-zinc-950">
-    <div id="root"></div>
+  <body>
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="#inicio" class="brand">Tiziano Roig</a>
+
+        <nav class="nav-desktop" aria-label="Navegación principal">
+          <a href="#inicio">Inicio</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#tecnologias">Tecnologías</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir menú"
+        >
+          <svg
+            class="icon-menu"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="4" x2="20" y1="12" y2="12" />
+            <line x1="4" x2="20" y1="6" y2="6" />
+            <line x1="4" x2="20" y1="18" y2="18" />
+          </svg>
+          <svg
+            class="icon-close"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <nav id="mobile-menu" class="nav-mobile" aria-label="Navegación móvil" hidden>
+        <a href="#inicio">Inicio</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#tecnologias">Tecnologías</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="container hero">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            Desarrollador Web &amp; Full-Stack
+          </div>
+
+          <h1 class="hero-title">Transformo ideas en sitios web y sistemas reales.</h1>
+
+          <div class="hero-bio">
+            <p>
+              Soy Tiziano Roig, estudiante de la Tecnicatura en Programación, desarrollador web y
+              creador de soluciones tecnológicas.
+            </p>
+            <p>
+              Combino desarrollo frontend, backend y automatización de procesos para construir
+              sitios rápidos para clientes y aplicaciones completas orientadas a negocio.
+            </p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#proyectos" class="btn btn-primary">
+              Ver proyectos
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m7 7 10 10" />
+                <path d="M17 7v10H7" />
+              </svg>
+            </a>
+
+            <a href="#contacto" class="btn btn-secondary">Contactar</a>
+
+            <a
+              href="https://github.com/TizianoRoig26"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              class="btn-icon"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+                />
+                <path d="M9 18c-4.51 2-5-2-7-2" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-avatar-wrap">
+          <div class="hero-avatar">
+            <img src="./images/avatar.png" alt="Foto de Tiziano Roig" />
+          </div>
+        </div>
+      </section>
+
+      <section id="proyectos" class="container section-block">
+        <div class="section-header">
+          <span class="section-eyebrow">Trabajo seleccionado</span>
+          <h2 class="section-title">Proyectos</h2>
+          <p class="section-subtitle">
+            Sitios web desarrollados para clientes reales y aplicaciones full-stack orientadas a
+            resolver necesidades concretas.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-media">
+              <img
+                src="./images/estilotravel.jpg"
+                alt="Captura de Estilotravel.com"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <div class="project-heading">
+                  <div>
+                    <span class="project-category">Turismo &amp; Traslados Privados</span>
+                    <h3 class="project-title">Estilotravel.com</h3>
+                  </div>
+                  <div class="project-links">
+                    <a
+                      href="https://estilotravel.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-chip"
+                      aria-label="Visitar Estilotravel.com"
+                    >
+                      Visitar
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" />
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+                <p class="project-desc">
+                  Sitio web para servicio de traslados privados de pasajeros, logística ejecutiva y
+                  recorridos turísticos por bodegas y montaña en Mendoza. Diseño responsive y
+                  contacto directo.
+                </p>
+              </div>
+              <ul class="stack-list" aria-label="Tecnologías de Estilotravel.com">
+                <li>WordPress</li>
+                <li>UI/UX</li>
+                <li>Diseño Responsive</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img
+                src="./images/savagewine.png"
+                alt="Captura de Savagewine.com.ar"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <div class="project-heading">
+                  <div>
+                    <span class="project-category">Turismo Premium &amp; Enoturismo</span>
+                    <h3 class="project-title">Savagewine.com.ar</h3>
+                  </div>
+                  <div class="project-links">
+                    <a
+                      href="https://savagewine.com.ar"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-chip"
+                      aria-label="Visitar Savagewine.com.ar"
+                    >
+                      Visitar
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" />
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+                <p class="project-desc">
+                  Web enfocada en turismo enológico privado en Mendoza. Diseño visual orientado a la
+                  conversión, rutas personalizadas por bodegas, alta montaña y atención trilingüe.
+                </p>
+              </div>
+              <ul class="stack-list" aria-label="Tecnologías de Savagewine.com.ar">
+                <li>WordPress</li>
+                <li>UI/UX</li>
+                <li>SEO Local</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img
+                src="./images/oscarroigtransporte.png"
+                alt="Captura de Oscarroigtransporte.com"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <div class="project-heading">
+                  <div>
+                    <span class="project-category">Web Corporativa &amp; Movilidad</span>
+                    <h3 class="project-title">Oscarroigtransporte.com</h3>
+                  </div>
+                  <div class="project-links">
+                    <a
+                      href="https://oscarroigtransporte.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-chip"
+                      aria-label="Visitar Oscarroigtransporte.com"
+                    >
+                      Visitar
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M7 7h10v10" />
+                        <path d="M7 17 17 7" />
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+                <p class="project-desc">
+                  Sitio corporativo para empresa de traslados ejecutivos, turísticos y enoturismo en
+                  Mendoza. Presentación clara de servicios, flota de vehículos y contacto directo.
+                </p>
+              </div>
+              <ul class="stack-list" aria-label="Tecnologías de Oscarroigtransporte.com">
+                <li>WordPress</li>
+                <li>Performance</li>
+                <li>Diseño Responsive</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="./images/foodstore.png" alt="Captura de FoodStore" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <div class="project-heading">
+                  <div>
+                    <span class="project-category">Aplicación Full-Stack</span>
+                    <h3 class="project-title">FoodStore</h3>
+                  </div>
+                  <div class="project-links">
+                    <a
+                      href="https://github.com/TizianoRoig26/Parcial"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-chip"
+                      aria-label="Ver código de FoodStore en GitHub"
+                    >
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+                        />
+                        <path d="M9 18c-4.51 2-5-2-7-2" />
+                      </svg>
+                      Código
+                    </a>
+                  </div>
+                </div>
+                <p class="project-desc">
+                  Sistema integral para gestión de pedidos gastronómicos. Frontend en TypeScript +
+                  Vite y backend en Spring Boot con PostgreSQL. Incluye catálogo, carrito
+                  persistente, órdenes y panel de administración.
+                </p>
+              </div>
+              <ul class="stack-list" aria-label="Tecnologías de FoodStore">
+                <li>TypeScript</li>
+                <li>Vite</li>
+                <li>Spring Boot</li>
+                <li>PostgreSQL</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media project-media-contain">
+              <img src="./images/tastserv.jpg" alt="Logo de TASTSERV" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <div class="project-heading">
+                  <div>
+                    <span class="project-category">Automatización &amp; Ciberseguridad</span>
+                    <h3 class="project-title">TASTSERV</h3>
+                  </div>
+                  <div class="project-links">
+                    <a
+                      href="https://github.com/TizianoRoig26/Final"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-chip"
+                      aria-label="Ver código de TASTSERV en GitHub"
+                    >
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+                        />
+                        <path d="M9 18c-4.51 2-5-2-7-2" />
+                      </svg>
+                      Código
+                    </a>
+                  </div>
+                </div>
+                <p class="project-desc">
+                  Sistema automatizado de escaneo de vulnerabilidades. Orquesta el descubrimiento de
+                  red con Nmap, análisis con OpenVAS / Greenbone, persistencia en PostgreSQL y
+                  notificación de reportes mediante n8n y Docker.
+                </p>
+              </div>
+              <ul class="stack-list" aria-label="Tecnologías de TASTSERV">
+                <li>Python</li>
+                <li>n8n</li>
+                <li>OpenVAS</li>
+                <li>Docker</li>
+                <li>PostgreSQL</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div
+              class="project-media"
+              data-gallery='["./images/turyvis-reservas.png","./images/turyvis-dashboard.png","./images/turyvis-tabla.jpg","./images/turyvis-config.png"]'
+            >
+              <img
+                src="./images/turyvis-reservas.png"
+                alt="Captura de TuryVis (1 de 4)"
+                loading="lazy"
+                class="gallery-img"
+              />
+              <button
+                type="button"
+                class="gallery-arrow gallery-prev"
+                aria-label="Imagen anterior de TuryVis"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m15 18-6-6 6-6" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                class="gallery-arrow gallery-next"
+                aria-label="Imagen siguiente de TuryVis"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </button>
+              <div class="gallery-dots" aria-label="Selector de capturas de TuryVis">
+                <button
+                  type="button"
+                  class="gallery-dot is-active"
+                  data-index="0"
+                  aria-label="Ver captura 1 de TuryVis"
+                ></button>
+                <button
+                  type="button"
+                  class="gallery-dot"
+                  data-index="1"
+                  aria-label="Ver captura 2 de TuryVis"
+                ></button>
+                <button
+                  type="button"
+                  class="gallery-dot"
+                  data-index="2"
+                  aria-label="Ver captura 3 de TuryVis"
+                ></button>
+                <button
+                  type="button"
+                  class="gallery-dot"
+                  data-index="3"
+                  aria-label="Ver captura 4 de TuryVis"
+                ></button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <div class="project-heading">
+                  <div>
+                    <span class="project-category">App de Gestión &amp; Turismo</span>
+                    <h3 class="project-title">TuryVis</h3>
+                  </div>
+                </div>
+                <p class="project-desc">
+                  Plataforma integral de gestión operativa para turismo y transporte. Centraliza
+                  reservas, calendario, itinerarios, bodegas, clientes, vehículos, gastos,
+                  liquidaciones y control de roles.
+                </p>
+              </div>
+              <ul class="stack-list" aria-label="Tecnologías de TuryVis">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Supabase</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="tecnologias" class="container section-block">
+        <div class="section-header">
+          <span class="section-eyebrow">Stack</span>
+          <h2 class="section-title">Tecnologías</h2>
+          <p class="section-subtitle">
+            Herramientas que utilizo para diseñar, desarrollar y desplegar sitios web y sistemas.
+          </p>
+        </div>
+
+        <div class="tech-grid">
+          <div class="tech-card">
+            <h3>Frontend</h3>
+            <ul class="tech-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Tailwind CSS</li>
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>React</li>
+            </ul>
+          </div>
+
+          <div class="tech-card">
+            <h3>Backend &amp; Datos</h3>
+            <ul class="tech-list">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Python</li>
+              <li>SQL</li>
+              <li>PostgreSQL</li>
+            </ul>
+          </div>
+
+          <div class="tech-card">
+            <h3>Web &amp; Herramientas</h3>
+            <ul class="tech-list">
+              <li>WordPress</li>
+              <li>Docker</li>
+              <li>n8n</li>
+              <li>Vite</li>
+              <li>Git</li>
+              <li>pnpm</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="container section-block">
+        <div class="contact-card">
+          <div class="contact-intro">
+            <span class="section-eyebrow">Contacto</span>
+            <h2 class="section-title">Hablemos sobre tu próximo proyecto</h2>
+            <p>
+              Podés escribirme directamente por WhatsApp, enviarme un correo o visitar mi perfil en
+              GitHub.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a
+              href="https://wa.me/5492612466616"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+              </svg>
+              WhatsApp (+54 9 261 246-6616)
+            </a>
+
+            <a href="mailto:tizianoroig26@gmail.com" class="btn btn-secondary">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              tizianoroig26@gmail.com
+            </a>
+
+            <a
+              href="https://github.com/TizianoRoig26"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+                />
+                <path d="M9 18c-4.51 2-5-2-7-2" />
+              </svg>
+              GitHub
+              <svg
+                class="icon-muted"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>Tiziano Roig &copy; <span id="current-year"></span></p>
+        <p>Hecho con HTML, CSS y JavaScript</p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
   </body>
 </html>
