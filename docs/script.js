@@ -18,8 +18,8 @@ if (menuToggle && mobileMenu) {
   });
 }
 
-const openGalleryBtn = document.getElementById('open-turyvis-gallery');
 const modal = document.getElementById('gallery-modal');
+const modalTitle = document.getElementById('modal-title');
 const modalBackdrop = document.getElementById('modal-backdrop');
 const modalClose = document.getElementById('modal-close');
 const modalImg = document.getElementById('modal-img');
@@ -27,30 +27,47 @@ const modalPrev = document.getElementById('modal-prev');
 const modalNext = document.getElementById('modal-next');
 const modalDots = document.getElementById('modal-dots');
 
-if (openGalleryBtn && modal && modalImg && modalDots) {
-  const images = JSON.parse(openGalleryBtn.getAttribute('data-gallery') || '[]');
+if (modal && modalImg && modalDots) {
+  let images = [];
+  let currentProjectTitle = 'Proyecto';
   let activeIndex = 0;
 
   const renderSlide = (index) => {
+    if (images.length === 0) return;
     activeIndex = (index + images.length) % images.length;
     modalImg.src = images[activeIndex];
-    modalImg.alt = `Captura de TuryVis (${activeIndex + 1} de ${images.length})`;
+    modalImg.alt = `Captura de ${currentProjectTitle} (${activeIndex + 1} de ${images.length})`;
 
     modalDots.querySelectorAll('.modal-dot').forEach((dot, i) => {
       dot.classList.toggle('is-active', i === activeIndex);
     });
   };
 
-  images.forEach((_, index) => {
-    const dot = document.createElement('button');
-    dot.type = 'button';
-    dot.className = 'modal-dot';
-    dot.setAttribute('aria-label', `Ver captura ${index + 1}`);
-    dot.addEventListener('click', () => renderSlide(index));
-    modalDots.appendChild(dot);
-  });
+  const openModal = (title, galleryImages) => {
+    currentProjectTitle = title;
+    images = galleryImages;
 
-  const openModal = () => {
+    if (modalTitle) {
+      modalTitle.textContent = `${title} — Capturas`;
+    }
+
+    const hasMultiple = images.length > 1;
+    if (modalPrev) modalPrev.hidden = !hasMultiple;
+    if (modalNext) modalNext.hidden = !hasMultiple;
+    modalDots.hidden = !hasMultiple;
+
+    modalDots.innerHTML = '';
+    if (hasMultiple) {
+      images.forEach((_, index) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'modal-dot';
+        dot.setAttribute('aria-label', `Ver captura ${index + 1}`);
+        dot.addEventListener('click', () => renderSlide(index));
+        modalDots.appendChild(dot);
+      });
+    }
+
     renderSlide(0);
     modal.hidden = false;
   };
@@ -59,7 +76,15 @@ if (openGalleryBtn && modal && modalImg && modalDots) {
     modal.hidden = true;
   };
 
-  openGalleryBtn.addEventListener('click', openModal);
+  document.querySelectorAll('[data-gallery]').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      const raw = trigger.getAttribute('data-gallery');
+      const title = trigger.getAttribute('data-title') || 'Proyecto';
+      if (!raw) return;
+      openModal(title, JSON.parse(raw));
+    });
+  });
+
   modalClose?.addEventListener('click', closeModal);
   modalBackdrop?.addEventListener('click', closeModal);
   modalPrev?.addEventListener('click', () => renderSlide(activeIndex - 1));
@@ -68,8 +93,8 @@ if (openGalleryBtn && modal && modalImg && modalDots) {
   document.addEventListener('keydown', (event) => {
     if (modal.hidden) return;
     if (event.key === 'Escape') closeModal();
-    if (event.key === 'ArrowLeft') renderSlide(activeIndex - 1);
-    if (event.key === 'ArrowRight') renderSlide(activeIndex + 1);
+    if (event.key === 'ArrowLeft' && images.length > 1) renderSlide(activeIndex - 1);
+    if (event.key === 'ArrowRight' && images.length > 1) renderSlide(activeIndex + 1);
   });
 }
 
