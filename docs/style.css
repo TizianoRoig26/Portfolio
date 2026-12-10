@@ -639,14 +639,25 @@ section[id] {
   position: relative;
   z-index: 1;
   width: 100%;
-  max-width: 52rem;
-  max-height: calc(100vh - 3rem);
+  max-width: 62rem;
+  max-height: calc(100vh - 2.5rem);
   overflow-y: auto;
   border: 1px solid var(--border-hover);
   border-radius: 1rem;
   background-color: #111216;
   padding: 1.5rem;
   box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.85);
+}
+
+.modal-body {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.modal-media-col {
+  display: flex;
+  flex-direction: column;
 }
 
 .modal-header {
@@ -675,7 +686,7 @@ section[id] {
 }
 
 .modal-info {
-  margin-top: 1.25rem;
+  margin-top: 0;
   display: flex;
   flex-direction: column;
   gap: 1.15rem;
@@ -864,6 +875,10 @@ section[id] {
 
   .tech-row {
     grid-template-columns: 14rem 1fr;
+  }
+
+  .modal-body {
+    grid-template-columns: 1.15fr 1fr;
   }
 
   .contact-card {

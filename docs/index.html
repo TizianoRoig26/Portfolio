@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./style.css?v=2" />
   </head>
   <body>
     <header class="navbar">
@@ -540,42 +540,46 @@
           </button>
         </div>
 
-        <div class="modal-stage">
-          <img id="modal-img" src="./images/turyvis-reservas.png" alt="Captura del proyecto" />
-          <button type="button" id="modal-prev" class="modal-arrow modal-prev" aria-label="Anterior">
-            &lsaquo;
-          </button>
-          <button type="button" id="modal-next" class="modal-arrow modal-next" aria-label="Siguiente">
-            &rsaquo;
-          </button>
-        </div>
-        <div class="modal-dots" id="modal-dots"></div>
-
-        <div class="modal-info">
-          <p class="modal-desc" id="modal-desc"></p>
-
-          <div class="modal-highlights-wrap">
-            <h4 class="modal-subheading">Lo implementado</h4>
-            <ul class="modal-highlights" id="modal-highlights"></ul>
+        <div class="modal-body">
+          <div class="modal-media-col">
+            <div class="modal-stage">
+              <img id="modal-img" src="./images/turyvis-reservas.png" alt="Captura del proyecto" />
+              <button type="button" id="modal-prev" class="modal-arrow modal-prev" aria-label="Anterior">
+                &lsaquo;
+              </button>
+              <button type="button" id="modal-next" class="modal-arrow modal-next" aria-label="Siguiente">
+                &rsaquo;
+              </button>
+            </div>
+            <div class="modal-dots" id="modal-dots"></div>
           </div>
 
-          <div class="modal-footer">
-            <ul class="modal-stack" id="modal-stack" aria-label="Tecnologías"></ul>
-            <a
-              id="modal-link"
-              href="#"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-primary"
-              hidden
-            >
-              Visitar sitio
-            </a>
+          <div class="modal-info">
+            <p class="modal-desc" id="modal-desc"></p>
+
+            <div class="modal-highlights-wrap">
+              <h4 class="modal-subheading">Lo implementado</h4>
+              <ul class="modal-highlights" id="modal-highlights"></ul>
+            </div>
+
+            <div class="modal-footer">
+              <ul class="modal-stack" id="modal-stack" aria-label="Tecnologías"></ul>
+              <a
+                id="modal-link"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                hidden
+              >
+                Visitar sitio
+              </a>
+            </div>
           </div>
         </div>
       </div>
     </div>
 
-    <script src="./script.js"></script>
+    <script src="./script.js?v=2"></script>
   </body>
 </html>
