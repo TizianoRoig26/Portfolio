@@ -383,6 +383,20 @@ section[id] {
 }
 
 /* Showcase Grid (3 columns on desktop, hover reveal) */
+.projects-group + .projects-group {
+  margin-top: 2.75rem;
+}
+
+.projects-group-title {
+  margin: 0 0 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
 .showcase-grid {
   display: grid;
   gap: 1.25rem;
